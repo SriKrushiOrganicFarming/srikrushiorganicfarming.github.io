@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.1](https://github.com/SriKrushiOrganicFarming/srikrushiorganicfarming.github.io/compare/v1.9.0...v1.9.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* downgrade @eslint/js to version 9.39.5 for compatibility ([7d76b43](https://github.com/SriKrushiOrganicFarming/srikrushiorganicfarming.github.io/commit/7d76b431c2d6574704907749dea56e6430505ffd))
+* downgrade release-please-action to version 5 for compatibility ([b76dae9](https://github.com/SriKrushiOrganicFarming/srikrushiorganicfarming.github.io/commit/b76dae9e02bae9f18e085cfc565b6c4ff094482c))
+
 ## [1.9.0](https://github.com/SriKrushiOrganicFarming/srikrushiorganicfarming.github.io/compare/v1.8.0...v1.9.0) (2026-09-09)
 
 
