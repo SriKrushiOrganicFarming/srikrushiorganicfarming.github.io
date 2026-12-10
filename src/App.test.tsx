@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 import { CartProvider } from './CartContext';
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 
 function renderApp() {
   return render(
@@ -37,6 +37,22 @@ describe('App Component', () => {
       '/product/neem-powder',
       '/product/vermicompost',
     ]);
+  });
+
+  test('renders the organic farming video section', () => {
+    renderApp();
+    expect(
+      screen.getByRole('heading', {
+        name: /starting with one acre: an amazing journey in organic farming/i,
+      })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByTitle('Starting with One Acre: An Amazing Journey in Organic Farming')
+    ).toHaveAttribute('src', 'https://www.youtube.com/embed/yihKjCtw4vY');
+    expect(screen.getByRole('link', { name: /watch on youtube/i })).toHaveAttribute(
+      'href',
+      'https://www.youtube.com/watch?v=yihKjCtw4vY'
+    );
   });
 
   test('renders footer text', () => {

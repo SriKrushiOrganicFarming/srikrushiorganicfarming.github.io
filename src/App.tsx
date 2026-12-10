@@ -90,6 +90,36 @@ function Products() {
           ))}
         </div>
       </section>
+      <section className="video-section">
+        <h2>Starting with One Acre: An Amazing Journey in Organic Farming</h2>
+        <div className="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/yihKjCtw4vY"
+            title="Starting with One Acre: An Amazing Journey in Organic Farming"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+        <p>
+          This is the journey of a farmer who practices organic farming without
+          chemical fertilizers or pesticides, making his own vermicompost and neem
+          cake for other farmers. In this video, Pichaiah shares his experiences,
+          challenges, and successes: from organic vegetables and mango orchard
+          management to direct selling, and from 50 vermicompost beds producing
+          about 200 tons a year to making neem cake.
+        </p>
+        <p>
+          <a
+            href="https://www.youtube.com/watch?v=yihKjCtw4vY"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch on YouTube
+          </a>
+          {' · Source: Bhumiputhra Telugu'}
+        </p>
+      </section>
     </>
   );
 }
